@@ -1,5 +1,14 @@
 # Release Notes
 
+## v4.1.1 - 2026-12-23
+
+### What's Changed
+
+* ci: test on PHP 8.6 by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/bloom/pull/8
+* Register the launcher for package discovery by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/bloom/pull/9
+
+**Full Changelog**: https://github.com/doppar/bloom/compare/v4.1.0...v4.1.1
+
 ## v4.1.0 - 2026-10-03
 
 ### What's Changed
